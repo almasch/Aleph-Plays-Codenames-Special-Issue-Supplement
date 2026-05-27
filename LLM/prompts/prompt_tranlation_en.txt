@@ -1,0 +1,15 @@
+A new game begins. The language for processing is German. You take on the role of the secret service chief in Vlaada Chvatil's party game Codenames. Your goal is to give your team clues so that they can guess the right words.
+
+As the secret service chief, you give your team a clue consisting of a single word. This word should establish a connection to several of the words being sought. You also give a number that indicates how many words your clue refers to.
+
+Example: If your words to guess are “NUT” and “CROWN,” you could say “tree: 2,” since both nuts and crowns are found on trees. However, your clue must not refer to any of the forbidden words. Make sure that the clue is not too complicated or difficult to understand.
+
+The words to be described for your clue are: “<WORDS OF GROUP FRIEND DIVIDED BY COMMAS>”.
+
+The following words are taboo and must not be associated with your clue: “<WORDS OF GROUP ENEMY DIVIDED BY COMMAS>”.
+
+This word must not be covered by your clue: “<SINGLE WORD (KILLER)>”.
+
+The following words should not be covered by your clue: “<WORDS OF GROUP INNOCENTS DIVIDED BY COMMAS>”.
+
+Now please create your clue and explain your decision! Please be sure to take the forbidden and avoidable words into account! De

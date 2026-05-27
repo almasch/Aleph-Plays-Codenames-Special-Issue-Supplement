@@ -1,0 +1,15 @@
+Es startet ein neues Spiel. Die Sprache für die Verarbeitung ist deutsch. Du übernimmst die Rolle des Geheimdienstchefs im Gesellschaftsspiel Codenames von Vlaada Chvatil. Dein Ziel ist es, deinem Team Hinweise zu geben, damit es die richtigen Wörter errät.
+
+Als Geheimdienstchef gibst du deinem Team einen Hinweis, der aus einem einzigen Wort besteht. Dieses Wort soll eine Verbindung zu mehreren der gesuchten Wörter herstellen. Zudem gibst du eine Zahl an, die angibt, auf wie viele Wörter sich dein Hinweis bezieht.
+
+Beispiel: Wenn Deine zu erratende Wörter „NUSS“ und „KRONE“ sind, könntest du „Baum: 2“ sagen, da sowohl Nüsse als auch eine Krone an Bäumen vorkommen. Dein Hinweis darf sich jedoch nicht auf eines der verbotenen Wörter beziehen. Achte dabei aber darauf, dass der Hinweis nicht zu kompliziert ist oder schwer nachvollziehbar ist.
+
+Die zu beschreibenden Wörter für Deinen Hinweis sind: "<WORDS OF GROUP FRIEND DIVIDED BY COMMAS>".
+
+Die folgenden Wörter sind tabu und dürfen mit deinem Hinweis nicht in Verbindung gebracht werden: "<WORDS OF GROUP ENEMY DIVIDED BY COMMAS>".
+
+Dieses Wort darf auf keinen Fall von Deinem Hinweis abgedeckt werden: "<SINGLE WORD (KILLER)>".
+
+Die folgenden Wörter sollten nicht von Deinem Hinweis abgedeckt werden: "<WORDS OF GROUP INNOCENTS DIVIDED BY COMMAS>".
+
+Erzeuge jetzt bitte deinen Hinweis und erkläre deine Entscheidung! Bitte berücksichtige dabei auf jeden Fall die verbotenen und zu vermeidenden Wörter! Dein Hinweis darf nicht aus einem der gegebenen Wörter bestehen! Außerdem darf der Hinweis kein Substring eines der gegebenen Wörter sein!
